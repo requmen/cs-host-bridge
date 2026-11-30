@@ -1,9 +1,56 @@
 {
-  "id": "com.cs-host.nuvio",
+  "name": "CS Host Bridge Lite",
   "version": "0.1.0",
-  "name": "CS Host Bridge",
-  "description": "Nuvio/Stremio uyumlu stream eklentisi için manifest taslağı. Çalışması için bu manifesti sunan bir sunucu ve /stream endpoint uygulaması gerekir.",
-  "resources": ["stream"],
-  "types": ["movie", "series"],
-  "catalogs": []
+  "description": "Nuvio için GitHub üzerinden dağıtılan sınırlı Türkçe sağlayıcı koleksiyonu. Backend gerektirmez; sağlayıcı JavaScript dosyaları CSNuvio upstream deposunda barındırılır.",
+  "author": "requmen",
+  "scrapers": [
+    {
+      "id": "cs-host-hdfilmcehennemi",
+      "name": "HDFilmCehennemi",
+      "description": "Türkçe film ve dizi sağlayıcısı",
+      "version": "1.0.16",
+      "author": "gs",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["tr"]
+    },
+    {
+      "id": "cs-host-dizipal",
+      "name": "DiziPal",
+      "description": "Türkçe film ve dizi sağlayıcısı",
+      "version": "1.0.16",
+      "author": "gs",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/dizipal.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["tr"]
+    },
+    {
+      "id": "cs-host-dizilla",
+      "name": "Dizilla",
+      "description": "Türkçe film ve dizi sağlayıcısı",
+      "version": "1.0.16",
+      "author": "gs",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/dizilla.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["tr"]
+    },
+    {
+      "id": "cs-host-filmmodu",
+      "name": "FilmModu",
+      "description": "Türkçe film sağlayıcısı",
+      "version": "1.0.16",
+      "author": "gs",
+      "supportedTypes": ["movie"],
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/filmmodu.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "contentLanguage": ["tr"]
+    }
+  ]
 }
