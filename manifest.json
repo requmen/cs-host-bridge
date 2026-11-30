@@ -1,0 +1,9 @@
+{
+  "id": "com.cs-host.nuvio",
+  "version": "0.1.0",
+  "name": "CS Host Bridge",
+  "description": "Nuvio/Stremio uyumlu stream eklentisi için manifest taslağı. Çalışması için bu manifesti sunan bir sunucu ve /stream endpoint uygulaması gerekir.",
+  "resources": ["stream"],
+  "types": ["movie", "series"],
+  "catalogs": []
+}
